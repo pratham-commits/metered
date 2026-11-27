@@ -51,6 +51,7 @@ keytool -importcert -noprompt \
   -alias rideshare-kafka-ca \
   -file /tmp/kafka-ca.crt \
   -keystore /tmp/kafka.client.truststore.jks \
+  -storetype JKS \
   -storepass changeit
 gcloud storage cp /tmp/kafka.client.truststore.jks \
   "gs://rideshare-dataproc-${PROJECT_ID}/flink/kafka.truststore.jks"

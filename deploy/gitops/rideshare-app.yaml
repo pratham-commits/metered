@@ -15,9 +15,16 @@ spec:
   destination:
     server: https://kubernetes.default.svc
     namespace: rideshare
+  # HPAs own the replica count of autoscaled deployments.
+  ignoreDifferences:
+    - group: apps
+      kind: Deployment
+      jsonPointers:
+        - /spec/replicas
   syncPolicy:
     automated:
       prune: true
       selfHeal: true
     syncOptions:
       - CreateNamespace=true
+      - RespectIgnoreDifferences=true

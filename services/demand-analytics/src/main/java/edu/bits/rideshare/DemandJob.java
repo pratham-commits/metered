@@ -86,6 +86,8 @@ public class DemandJob {
                                         (event, previousTimestamp) ->
                                                 event.eventTime
                                 )
+                                // Quiet Kafka partitions must not hold the watermark back.
+                                .withIdleness(Duration.ofSeconds(30))
                 );
 
         DataStream<String> results = events

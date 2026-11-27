@@ -39,3 +39,7 @@ target/
 # Local/internal docs (submission design + presentation live at repo root)
 docs/
 .diagrams_pkgs/
+
+# Local submission bundle (not the Git source of truth)
+submission/
+submission.zip

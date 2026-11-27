@@ -48,7 +48,7 @@ DRIVER_HTTP = os.environ.get(
     "DRIVER_HTTP", "http://driver.rideshare.svc.cluster.local:8002"
 )
 TRIP_URL = os.environ.get(
-    "TRIP_URL", "http://trip-tracking.rideshare.svc.cluster.local:8006"
+    "TRIP_URL", "http://trip-tracking.rideshare.svc.cluster.local"
 )
 DISPATCH_GRPC = os.environ.get(
     "DISPATCH_GRPC", "dispatch.rideshare.svc.cluster.local:9005"

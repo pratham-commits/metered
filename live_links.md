@@ -33,7 +33,7 @@ These are separate LoadBalancer URLs used to **demonstrate** letters (demand, ob
 |---|---|---|
 | **Demand page** (Flink 1-minute windows / letter **e**) | http://34.14.132.230/demand/page | None |
 | **Grafana** (metrics dashboards / letter **h**) | http://8.231.70.2 | Username: `admin` · Password: `admin` |
-| **Prometheus** (raw metrics backend / letter **h**) | http://35.200.197.156:9090 | None |
+| **Prometheus** (raw metrics backend / letter **h**) | http://34.14.150.122 | None |
 | **Argo CD** (GitOps sync status / letter **d**) | https://8.234.64.238 | Username: `admin` · Password: `X4mSyTYEmnTp3oNK` |
 
 **Argo CD tip:** the browser may warn about the certificate (IP / self-signed). Choose Advanced → Proceed to continue.
