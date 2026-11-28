@@ -67,6 +67,8 @@ kind: Service
 metadata:
   name: matching
   namespace: rideshare
+    annotations:
+    rideshare.io/demo: "evaluation"
 spec:
   selector:
     app: matching
